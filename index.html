@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="AI COMMERCE: demonstração de uma solução pessoal para pesquisa e análise de oportunidades comerciais no Mercado Livre.">
+<title>AI COMMERCE | Pesquisa e inteligência comercial</title>
+<style>
+:root{--bg:#0b1220;--panel:#121e30;--panel2:#17263b;--text:#edf3fb;--muted:#a8b7ca;--blue:#62a5ff;--cyan:#55d6d0;--line:#293a52}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,Segoe UI,Arial,sans-serif;line-height:1.6}
+.wrap{width:min(1080px,92%);margin:auto}
+header{padding:22px 0;border-bottom:1px solid var(--line)}
+nav{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+.brand{font-weight:850;letter-spacing:1.5px;font-size:20px}
+.brand span{color:var(--cyan)}
+nav a{color:var(--muted);text-decoration:none;font-size:14px;margin-left:18px}
+.hero{padding:76px 0 54px;max-width:850px}
+.eyebrow{color:var(--cyan);font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+h1{font-size:clamp(36px,6vw,62px);line-height:1.08;letter-spacing:-2px;margin:16px 0}
+h1 span{color:var(--blue)}
+p{color:var(--muted)}
+.hero p{font-size:18px;max-width:720px}
+.status{display:inline-flex;align-items:center;gap:9px;padding:9px 13px;border:1px solid #47617c;border-radius:30px;color:#d6e8ff;font-size:13px;margin-top:15px}
+.dot{width:8px;height:8px;border-radius:50%;background:#f4c76b}
+section{padding:42px 0}
+h2{font-size:27px;margin:0 0 10px}
+.section-intro{max-width:720px;margin-top:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:25px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:22px}
+.card h3{margin:8px 0;font-size:17px}
+.card p{font-size:14px;margin-bottom:0}
+.symbol{font-size:23px;color:var(--cyan)}
+.demo{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px;margin-top:25px}
+.demo-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.demo-label{font-size:11px;color:#f4c76b;font-weight:800;letter-spacing:1px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}
+button{background:var(--panel2);color:var(--text);border:1px solid var(--line);padding:10px 14px;border-radius:9px;cursor:pointer}
+button.active{background:#21466c;border-color:var(--blue)}
+.panel{display:none}.panel.active{display:block}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.metric{background:var(--panel2);padding:17px;border-radius:11px}
+.metric small{display:block;color:var(--muted)}
+.metric strong{font-size:24px}
+.product{display:flex;justify-content:space-between;gap:15px;align-items:center;flex-wrap:wrap;background:var(--panel2);padding:17px;border-radius:11px}
+.product strong{display:block}
+.tag{font-size:12px;color:var(--cyan)}
+.notice{border-left:3px solid #e6b95d;background:#2a261d;padding:14px 17px;border-radius:7px;color:#f4e5c4;font-size:13px;margin-top:20px}
+.steps{counter-reset:step}
+.step{display:flex;gap:15px;margin:17px 0}
+.number{flex:0 0 32px;height:32px;border-radius:50%;display:grid;place-items:center;background:#21466c;color:white;font-weight:800}
+footer{border-top:1px solid var(--line);padding:28px 0;margin-top:30px;font-size:13px;color:var(--muted)}
+@media(max-width:720px){.grid{grid-template-columns:1fr}.metrics{grid-template-columns:1fr}.hero{padding-top:50px}nav a{margin-left:0;margin-right:12px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <nav>
+   <div class="brand">AI <span>COMMERCE</span></div>
+   <div><a href="#solucao">Solução</a><a href="#demonstracao">Demonstração</a><a href="#processo">Processo</a></div>
+  </nav>
+ </div>
+</header>
+<main class="wrap">
+ <div class="hero">
+  <div class="eyebrow">Pesquisa · Análise · Inteligência comercial</div>
+  <h1>Decisões comerciais com mais <span>informação.</span></h1>
+  <p>AI COMMERCE é uma solução pessoal em desenvolvimento para organizar pesquisas de produtos, analisar oportunidades comerciais e acompanhar resultados de campanhas de afiliados.</p>
+  <div class="status"><span class="dot"></span> Integração oficial com a API do Mercado Livre: aguardando autorização</div>
+ </div>
+
+ <section id="solucao">
+  <h2>O que a solução oferece</h2>
+  <p class="section-intro">Uma plataforma organizada para transformar informações verificáveis em avaliações claras, mantendo o controle das decisões com o usuário.</p>
+  <div class="grid">
+   <article class="card"><div class="symbol">⌕</div><h3>Pesquisa de produtos</h3><p>Registro e organização de produtos candidatos, com origem dos dados e data de observação.</p></article>
+   <article class="card"><div class="symbol">◈</div><h3>Inteligência comercial</h3><p>Análise de preços, comissões estimadas e qualidade das informações disponíveis.</p></article>
+   <article class="card"><div class="symbol">↗</div><h3>Campanhas e resultados</h3><p>Organização de links de afiliados e acompanhamento de métricas informadas pelo usuário.</p></article>
+  </div>
+ </section>
+
+ <section id="demonstracao">
+  <h2>Demonstração da plataforma</h2>
+  <p class="section-intro">Explore uma representação visual dos módulos e do fluxo de trabalho.</p>
+  <div class="demo">
+   <div class="demo-head"><strong>Painel AI COMMERCE</strong><span class="demo-label">DADOS FICTÍCIOS · AMBIENTE ILUSTRATIVO</span></div>
+   <div class="tabs">
+    <button class="active" data-tab="visao">Visão geral</button>
+    <button data-tab="pesquisa">Pesquisa</button>
+    <button data-tab="produto">Produtos</button>
+    <button data-tab="resultados">Resultados</button>
+   </div>
+   <div class="panel active" id="visao">
+    <div class="metrics">
+     <div class="metric"><small>Candidatos ilustrativos</small><strong>06</strong></div>
+     <div class="metric"><small>Produtos no exemplo</small><strong>03</strong></div>
+     <div class="metric"><small>Relatórios ilustrativos</small><strong>02</strong></div>
+    </div>
+    <p>Visão resumida dos módulos de pesquisa, catálogo e acompanhamento.</p>
+   </div>
+   <div class="panel" id="pesquisa">
+    <h3>Banco de candidatos</h3>
+    <p>Os candidatos podem registrar nome, preço observado, marketplace, origem da informação, data e comissão informada.</p>
+    <p class="tag">A aprovação humana é necessária antes de adicionar um candidato ao catálogo.</p>
+   </div>
+   <div class="panel" id="produto">
+    <h3>Exemplo de produto ilustrativo</h3>
+    <div class="product"><div><strong>Produto demonstrativo</strong><span class="tag">Exemplo fictício · Mercado Livre</span></div><div><strong>R$ 159,90</strong><span class="tag">Comissão hipotética: 12%</span></div></div>
+    <p>Comissão estimada no exemplo: R$ 19,19. Não representa oferta, preço ou comissão real.</p>
+   </div>
+   <div class="panel" id="resultados">
+    <h3>Acompanhamento de campanhas</h3>
+    <p>O módulo permite registrar manualmente cliques, vendas e comissões confirmadas, com filtros por período e análises por produto e campanha.</p>
+    <p class="tag">Nenhuma métrica desta demonstração está conectada a uma conta real.</p>
+   </div>
+   <div class="notice">Esta é uma demonstração pública ilustrativa. Os números e exemplos são fictícios. A plataforma ainda não está conectada à API do Mercado Livre. Nenhuma conta de terceiros é conectada ou administrada.</div>
+  </div>
+ </section>
+
+ <section id="processo">
+  <h2>Como funciona o processo</h2>
+  <div class="steps">
+   <div class="step"><div class="number">1</div><div><strong>Pesquisar</strong><p>Reunir informações de produtos a partir de fontes autorizadas e identificadas.</p></div></div>
+   <div class="step"><div class="number">2</div><div><strong>Avaliar</strong><p>Organizar dados, comparar oportunidades e distinguir estimativas de resultados confirmados.</p></div></div>
+   <div class="step"><div class="number">3</div><div><strong>Aprovar</strong><p>O responsável revisa os candidatos antes de incorporá-los ao catálogo.</p></div></div>
+   <div class="step"><div class="number">4</div><div><strong>Acompanhar</strong><p>Registrar resultados e consultar relatórios de desempenho.</p></div></div>
+  </div>
+ </section>
+</main>
+<footer><div class="wrap">AI COMMERCE · Projeto pessoal em desenvolvimento.<br>Esta página é apenas uma apresentação demonstrativa e não representa uma parceria, aprovação ou endosso do Mercado Livre.</div></footer>
+<script>
+document.querySelectorAll("[data-tab]").forEach(button=>{
+ button.addEventListener("click",()=>{
+  document.querySelectorAll("[data-tab]").forEach(item=>item.classList.remove("active"));
+  document.querySelectorAll(".panel").forEach(item=>item.classList.remove("active"));
+  button.classList.add("active");
+  document.getElementById(button.dataset.tab).classList.add("active");
+ });
+});
+</script>
+</body>
+</html>
